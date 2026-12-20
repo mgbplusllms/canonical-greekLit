@@ -1060,7 +1060,7 @@
     <div type="textpart" subtype="anapests">
         <sp><speaker>Chorus Leader</speaker>
 <l xml:base="urn:cts:greekLit:tlg0006.tlg011.perseus-eng2" rend="indent" resp="perseus" n="1251">Alas! for your unhappy mother, who over your corpse has closed the high hopes of her life! Born of a noble stock, counted most happy in your lot, </l>
-<l xml:base="urn:cts:greekLit:tlg0006.tlg011.perseus-eng2" resp="perseus" n="1255">ah! what a tragic death is yours! Ha! who are those I see on yonder pinnacles darting to and fro with flaming torches in their hands? Some new calamity wiII soon alight on <placeName key="perseus,Troy">Troy</placeName>.</l>  <stage rend="italic">Soldiers are seen on the battlements of <placeName key="perseus,Troy">Troy</placeName>, torch in hand.</stage> </sp>
+<l xml:base="urn:cts:greekLit:tlg0006.tlg011.perseus-eng2" resp="perseus" n="1255">ah! what a tragic death is yours! Ha! who are those I see on yonder pinnacles darting to and fro with flaming torches in their hands? Some new calamity will soon alight on <placeName key="perseus,Troy">Troy</placeName>.</l>  <stage rend="italic">Soldiers are seen on the battlements of <placeName key="perseus,Troy">Troy</placeName>, torch in hand.</stage> </sp>
 
 <milestone resp="perseus" unit="card" n="1260"/>
 <sp><speaker>Talthybius</speaker>
@@ -1150,7 +1150,7 @@
 <l xml:base="urn:cts:greekLit:tlg0006.tlg011.perseus-eng2" rend="indent" resp="perseus" n="1320">And the dust, mounting to heaven on wings like smoke, will rob me of the sight of my home.</l></sp>
 
 <sp><speaker>Chorus</speaker>
-<l xml:base="urn:cts:greekLit:tlg0006.tlg011.perseus-eng2" rend="indent" resp="perseus" n="1322">The name of my country wiII pass into obscurity; all is scattered far and wide, and hapless Troy has ceased to be.</l></sp>
+<l xml:base="urn:cts:greekLit:tlg0006.tlg011.perseus-eng2" rend="indent" resp="perseus" n="1322">The name of my country will pass into obscurity; all is scattered far and wide, and hapless Troy has ceased to be.</l></sp>
 
 <sp><speaker>Hecuba</speaker>
 <l xml:base="urn:cts:greekLit:tlg0006.tlg011.perseus-eng2" rend="indent" resp="perseus" n="1325" part="I">Did you know, did you hear?</l></sp>
